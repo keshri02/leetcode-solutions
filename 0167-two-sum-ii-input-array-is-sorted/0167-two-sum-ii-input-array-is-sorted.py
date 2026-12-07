@@ -1,15 +1,10 @@
 class Solution:
     def twoSum(self, numbers: list[int], target: int) -> list[int]:
-        n=len(numbers)
-        left=0
-        right=n-1
-        while left<right:
-            add=numbers[left]+numbers[right]
-            if add == target:
-                return [left+1,right+1]
-            elif add>target:
-                right-=1
-            else:
-                left+=1
-        
+        dict={}
+        for i in range(len(numbers)):
+            diff=target-numbers[i]
+            if diff in dict:
+                return[dict[diff]+1,i+1]
+            dict[numbers[i]]=i
+
         
