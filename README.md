@@ -355,6 +355,7 @@
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/keshri02/leetcode-solutions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/keshri02/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/keshri02/leetcode-solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/keshri02/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/keshri02/leetcode-solutions/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/keshri02/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1201-ugly-number-iii](https://github.com/keshri02/leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -673,4 +674,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/keshri02/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/keshri02/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
